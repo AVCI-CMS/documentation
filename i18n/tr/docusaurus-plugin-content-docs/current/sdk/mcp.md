@@ -21,7 +21,7 @@ Content-Type: application/json
 Accept: application/json, text/event-stream
 ```
 
-### 2. Yerel `stdio` Köprüsü (`@avci-cms/mcp-server`)
+### 2. Yerel `stdio` Köprüsü (`@avcicms/mcp-server`)
 Yerel masaüstü IDE'ler ve CLI ajanları için resmi hafif `stdio` paketini kullanabilirsiniz:
 
 ```json
@@ -29,7 +29,7 @@ Yerel masaüstü IDE'ler ve CLI ajanları için resmi hafif `stdio` paketini kul
   "mcpServers": {
     "avci-cms": {
       "command": "npx",
-      "args": ["-y", "@avci-cms/mcp-server"],
+      "args": ["-y", "@avcicms/mcp-server"],
       "env": {
         "AVCI_MCP_TOKEN": "mcp_live_anahtariniz"
       }
