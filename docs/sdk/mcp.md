@@ -21,7 +21,7 @@ Content-Type: application/json
 Accept: application/json, text/event-stream
 ```
 
-### 2. Local `stdio` Bridge (`@avci-cms/mcp-server`)
+### 2. Local `stdio` Bridge (`@avcicms/mcp-server`)
 Use the official lightweight `stdio` bridge for local desktop IDEs and CLI agents:
 
 ```json
@@ -29,7 +29,7 @@ Use the official lightweight `stdio` bridge for local desktop IDEs and CLI agent
   "mcpServers": {
     "avci-cms": {
       "command": "npx",
-      "args": ["-y", "@avci-cms/mcp-server"],
+      "args": ["-y", "@avcicms/mcp-server"],
       "env": {
         "AVCI_MCP_TOKEN": "mcp_live_your_token_here"
       }

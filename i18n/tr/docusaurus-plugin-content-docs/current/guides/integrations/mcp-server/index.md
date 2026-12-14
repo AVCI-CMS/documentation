@@ -16,4 +16,4 @@ description: "Çalışma alanınız için kapsamlı mcp_live_... erişim anahtar
 ## Anahtar İptali (Revoke)
 Aktif bir anahtarın yanındaki **İptal Et** butonuna tıkladığınızda ilgili anahtar tüm Streamable HTTP ve `stdio` oturumlarında anında geçersiz kılınır.
 
-IDE kurulum örnekleri ve tüm araç şemaları için [MCP Sunucusu Geliştirici Rehberi](/docs/sdk/mcp) sayfasına göz atın.
+IDE kurulum örnekleri ve tüm araç şemaları için [MCP Sunucusu Geliştirici Rehberi](/sdk/mcp) sayfasına göz atın.
