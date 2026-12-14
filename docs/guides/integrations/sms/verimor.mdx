@@ -34,3 +34,7 @@ To activate this integration, you need to provide the following information in t
 ## Developer & API Integration
 
 This integration is managed in the AVCI CMS backend with the `IntegrationType.VERIMOR` enum value. After completing the configuration via the admin panel, the system will automatically start using `Verimor` services.
+
+## SMS Phone Verification & Enterprise Platform Fallback
+- **Phone Verification (OTP):** Used for panel user phone verification (`/api/v1/admin/auth/send-phone-verification`) and merchant authorized WhatsApp phone verification (`/api/v1/merchant/management/settings/:_id/whatsapp/send-otp`) with strict E.164 normalization, 60-second resend cooldown, and hourly rate limits.
+- **Enterprise Fallback:** Workspaces on the **Enterprise** plan automatically fall back to AVCI CMS's platform Verimor gateway if they have not configured their own SMS credentials yet. Non-Enterprise plans must configure their own Verimor credentials under Workspace Integrations.
