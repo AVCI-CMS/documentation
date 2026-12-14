@@ -16,4 +16,4 @@ Workspace owners and admins on **Pro** and **Enterprise** plans can issue scoped
 ## Revoking a Token
 Click **Revoke** next to any active token in the token list. Revoked tokens are rejected across all Streamable HTTP and `stdio` sessions.
 
-See the full [MCP Server Developer Guide](/docs/sdk/mcp) for IDE snippets and tool schemas.
+See the full [MCP Server Developer Guide](/sdk/mcp) for IDE snippets and tool schemas.
